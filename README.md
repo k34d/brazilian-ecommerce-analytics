@@ -76,6 +76,7 @@ The Gold layer includes consolidated data quality reporting.
 
 - `brazilian_ecommerce_dashboard.png` — Dashboard screenshot
 - `README.md` — Project documentation
+- `01_brazilian_ecommerce_data_exploration.ipynb` — Databricks notebook containing data exploration, transformation, data quality checks, and analytics.
 
 ## Dataset
 
